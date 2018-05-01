@@ -2,4 +2,4 @@
 
 ## Generator flow
 
-![Generator flow](generator-flow.png)
+![Generator flow](https://github.com/zce/zce-cli/raw/master/doc/generator-flow.png)
