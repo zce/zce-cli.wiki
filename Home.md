@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="http://cli.zce.me"><img src="http://cli.zce.me/assets/logo.png" alt="zce-cli" height="380"></a>
+  <a href="https://github.com/zce/zce-cli"><img src="https://raw.githubusercontent.com/zce/zce-cli/master/doc/logo.png" alt="zce-cli" height="360"></a>
   <p align="center">A CLI tool for my personal productivity, inspired by vue-cli &amp; yeoman &amp; etc.</p>
 </p>
 <p align="center">
@@ -29,7 +29,7 @@ $ npm install -g zce-cli
 
 ### Generator
 
-> Simple scaffolding for generate project.
+> Simple scaffolding for generate project. [How to work](doc/how-to-work.md).
 
 #### init
 
@@ -91,11 +91,11 @@ Current available templates list:
 
 Maybe more: https://github.com/zce-templates
 
-> You can also run `zce ls` to see all available official templates in real time.
+> You can also run `zce ls` to see all available [official templates](doc/official-templates.md) in real time.
 
 #### Create Your Template
 
-To create and distribute your own template, refer to [How to create template](doc/template.md)
+To create and distribute your own template, refer to [Create new template](doc/create-template.md).
 
 > Maybe fork an official template or use [zce-templates/template](https://github.com/zce-templates/template) is a better decision.
 
@@ -174,16 +174,3 @@ generator.list(username, { short })
 [devdependency-url]: https://david-dm.org/zce/zce-cli?type=dev
 [style-image]: https://img.shields.io/badge/code_style-standard-brightgreen.svg
 [style-url]: http://standardjs.com
-
-<!--
-- https://github.com/tj/commander.js
-- https://github.com/sindresorhus/log-update
-- https://github.com/segmentio/metalsmith
-- https://github.com/sindresorhus/fullname
-- https://github.com/yeoman/update-notifier
-- https://github.com/catdad/mock-stdio
-- https://cnodejs.org/topic/549cd2cd8ade094b67f3fcb6
-- https://github.com/sindresorhus/hook-std
-- https://www.npmjs.com/package/pad-stdio
-- https://www.npmjs.com/package/mock-stdio
- -->
